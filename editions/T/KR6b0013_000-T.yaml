@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6b0013/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 長壽王經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T03/T03n0161.xml
+    old_id: T03n0161
+hash: sha256:c3f4b9bcb64e4528893934e27ad13aad3ef2c66eb31526d8801335d02d01154a
