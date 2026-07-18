@@ -33,7 +33,7 @@ assets:
   - {seq: 0, filename: KR6b0013_000.yaml, hash: 'sha256:c3f4b9bcb64e4528893934e27ad13aad3ef2c66eb31526d8801335d02d01154a'}
   - {seq: 1, filename: KR6b0013_001.yaml, hash: 'sha256:de80c37abec0e89672db1b08aaf46416ad0cd52594b428b5fed65e9970594e65'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6b0013_000.markers.yaml, hash: 'sha256:951ac8c4c5bde1a7ad326b305ee3a153432b3afd5ac08ff2f68dc1f1b539bd89'}
+  - {seq: 0, role: markers, filename: assets/KR6b0013_000.markers.yaml, hash: 'sha256:084cb94c0863851619540760c97c294028c82f2914753828d603ebab0d7ab876'}
   - {seq: 1, role: markers, filename: assets/KR6b0013_001.markers.yaml, hash: 'sha256:040a7f8f5c21ccd6c7767dfaafb8124997c30f5057fc9410778a47197f590f34'}
 table_of_contents:
 - ref:
@@ -46,7 +46,7 @@ table_of_contents:
   label: 長壽王經
   type: juan
   level: 1
-hash: sha256:0393835abc32d387a0975849df1d98fec517157029ee3ff77335582567298a22
+hash: sha256:b27b00eeaea065b15035f0b5c54837ef2e5225c7997d5c72129a5b95b3971364
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
